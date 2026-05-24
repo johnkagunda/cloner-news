@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hacker News Reader</title>
+    <link rel="stylesheet" href="./css/base.css" />
+    <link rel="stylesheet" href="./css/layout.css" />
+    <link rel="stylesheet" href="./css/components.css" />
+  </head>
+  <body>
+    <header class="hn-header">
+      <div class="hn-header__inner">
+        <h1 class="hn-title">Hacker News Reader</h1>
+        <nav class="hn-nav" aria-label="Feed navigation">
+          <button type="button" class="hn-tab" data-feed="top" aria-pressed="true">
+            Top
+          </button>
+          <button type="button" class="hn-tab" data-feed="new" aria-pressed="false">
+            New
+          </button>
+          <button type="button" class="hn-tab" data-feed="job" aria-pressed="false">
+            Jobs
+          </button>
+        </nav>
+      </div>
+      <div id="live-banner" class="hn-live-banner" role="status" aria-live="polite" hidden>
+        <div class="hn-live-banner__content">
+          <span id="live-banner-text" class="hn-live-banner__text"></span>
+          <button id="live-banner-action" type="button" class="hn-live-banner__btn">View updates</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="hn-main">
+      <section class="hn-feed" aria-label="Stories" id="feed"></section>
+
+      <div class="hn-loading" id="loading" hidden>
+        <div class="hn-loading__spinner" aria-hidden="true"></div>
+        <div class="hn-loading__text">Loading…</div>
+      </div>
+
+      <div class="hn-empty" id="empty" hidden>
+        <p>No items found.</p>
+      </div>
+
+      <div class="hn-actions" aria-label="More content">
+        <button id="load-more" type="button" class="hn-btn" hidden>Load more</button>
+      </div>
+
+      <p class="hn-end" id="end" hidden>That’s all for now.</p>
+    </main>
+
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
+
